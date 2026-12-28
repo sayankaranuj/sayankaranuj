@@ -50,10 +50,10 @@ An AI-powered, multi-agent platform for attack surface reconnaissance and vulner
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark" alt="Top languages"/>
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark-blue" alt="Contribution streak"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sayankaranuj&layout=compact&theme=github_dark" alt="Top languages"/>
+<img src="https://streak-stats.demolab.com?user=sayankaranuj&theme=github-dark-blue" alt="Contribution streak"/>
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/snake.svg" alt="Snake eating my contributions" width="100%"/>
+<img src="https://raw.githubusercontent.com/sayankaranuj/sayankaranuj/output/snake.svg" alt="Snake eating my contributions" width="100%"/>
 
 </div>
 
