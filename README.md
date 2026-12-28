@@ -50,16 +50,13 @@ An AI-powered, multi-agent platform for attack surface reconnaissance and vulner
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sayankaranuj&layout=compact&theme=github_dark" alt="Top languages"/>
-<img src="https://streak-stats.demolab.com?user=sayankaranuj&theme=github-dark-blue" alt="Contribution streak"/>
-
 <img src="https://raw.githubusercontent.com/sayankaranuj/sayankaranuj/output/snake.svg" alt="Snake eating my contributions" width="100%"/>
 
 </div>
 
 ## 📡 Open a connection
 
-[LinkedIn](https://www.linkedin.com/in/anuj-sayankar) · [Email](mailto:anujsayankar)
+[LinkedIn](https://www.linkedin.com/in/anuj-sayankar) · [Email](mailto:anujsayankar@gmail.com)
 
 <div align="center">
 
